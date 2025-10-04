@@ -1,0 +1,11 @@
+.env
+.vscode
+__pycache__/
+build
+dist
+Output
+SLIDE
+Test
+debug.py
+main.spec
+dist.zip
